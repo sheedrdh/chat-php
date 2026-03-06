@@ -1,0 +1,30 @@
+# Dossier contexte (instructions / prompts locaux)
+/contexte/
+
+# Dépendances Composer
+/vendor/
+composer.phar
+composer.lock
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Fichiers IDE / éditeur
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs & fichiers temporaires
+*.log
+/tmp/
+
+# Fichiers d'environnement / configuration locale
+.env
+.env.local
+
+# Cache
+*.cache
